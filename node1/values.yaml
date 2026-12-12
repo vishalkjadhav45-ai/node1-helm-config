@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: vishalkjadhav45/node1
-  tag: "86039832789083612831c81e1a72a412ba29ff9a"
+  tag: "46208345307ac03eb761bf24e2c1640b3b28c340"
   pullPolicy: IfNotPresent
 
 containerPort: 3000
